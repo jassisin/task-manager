@@ -1,0 +1,34 @@
+=== PERSONAL TASK MANAGER DATA ===
+
+Created on: November 5, 2025
+Total Tasks: 0
+
+===============================
+
+This file stores exported personal tasks data.
+Tasks are automatically saved to localStorage and can be exported/imported.
+
+TASK STRUCTURE:
+- Task ID: Unique identifier
+- Text: Task description
+- Status: COMPLETED or PENDING
+- Priority: HIGH, MEDIUM, or LOW
+- Due Date: Target completion date
+- Reminder: Alert date and time
+- Created: Creation timestamp
+- Updated: Last modification timestamp
+
+FEATURES:
+- Priority-based organization
+- Due date tracking with overdue alerts
+- Reminder notifications
+- Filter by status and priority
+- Export/Import functionality
+- Data persistence via localStorage
+
+DATA LOCATION: localStorage key 'personalTodos'
+
+===============================
+
+No tasks have been exported yet. 
+Add tasks in the Personal TODO Manager to see them here.

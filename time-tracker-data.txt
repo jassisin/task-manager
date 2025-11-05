@@ -1,0 +1,53 @@
+=== TIME TRACKER DATA ===
+
+Created on: November 5, 2025
+Total Activities: 0
+
+=========================
+
+This file stores exported time tracking activities.
+Activities are automatically saved to localStorage and can be exported/imported.
+
+ACTIVITY CATEGORIES:
+- Meeting: Team meetings and calls
+- Coding: Development and programming
+- Review: Code reviews and testing
+- Documentation: Writing and updating docs
+- Planning: Project planning and design
+- Learning: Training and skill development
+- Break: Rest periods and breaks
+- Other: Miscellaneous activities
+
+ACTIVITY STRUCTURE:
+- Activity ID: Unique identifier
+- Name: Activity description
+- Category: Activity type from predefined list
+- Date: Date when activity occurred
+- Start Time: Activity start time
+- End Time: Activity end time
+- Duration: Calculated time spent (minutes)
+- Description: Additional notes (optional)
+- Created: Creation timestamp
+- Updated: Last modification timestamp
+
+FEATURES:
+- Daily activity tracking
+- Duration calculation and validation
+- Category-based organization
+- Monthly reports with charts
+- Filter by date and category
+- Export/Import functionality
+- Data persistence via localStorage
+
+DATA LOCATION: localStorage key 'timeTrackerActivities'
+
+VALIDATION RULES:
+- End time must be after start time
+- Activities cannot overlap (optional validation)
+- Date cannot be in the future
+- Maximum 24 hours per activity
+
+=========================
+
+No activities have been tracked yet. 
+Add activities in the Time Tracker to see them here.

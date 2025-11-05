@@ -1,0 +1,41 @@
+=== TEAM TASK MANAGER DATA ===
+
+Created on: November 5, 2025
+Total Tasks: 0
+
+==============================
+
+This file stores exported team tasks data.
+Tasks are automatically saved to localStorage and can be exported/imported.
+
+TEAM MEMBERS:
+1. Goutam (Color: #FF6B6B)
+2. Keerthana (Color: #4ECDC4)
+3. Harmeet (Color: #45B7D1)
+4. Kunal (Color: #96CEB4)
+5. Vamsi (Color: #FECA57)
+6. Other (Color: #9B59B6)
+
+TASK STRUCTURE:
+- Task ID: Unique identifier
+- Text: Task description
+- Assignee: Team member assigned to task
+- Status: COMPLETED or PENDING
+- Priority: HIGH, MEDIUM, or LOW
+- Created: Creation timestamp
+- Updated: Last modification timestamp
+
+FEATURES:
+- Team member assignment with color coding
+- Priority-based organization
+- Filter by team member and status
+- Collaborative task tracking
+- Export/Import functionality
+- Data persistence via localStorage
+
+DATA LOCATION: localStorage key 'teamTodos'
+
+==============================
+
+No team tasks have been exported yet. 
+Add tasks in the Team Task Manager to see them here.

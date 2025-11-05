@@ -1,0 +1,56 @@
+=== NOTES MANAGER DATA ===
+
+Created on: November 5, 2025
+Total Notes: 0
+
+==========================
+
+This file stores exported notes data.
+Notes are automatically saved to localStorage and can be exported/imported.
+
+NOTE STRUCTURE:
+- Note ID: Unique identifier (timestamp + random)
+- Title: Note title (max 100 characters)
+- Content: Note content (max 1000 characters)
+- Created: Creation timestamp
+- Updated: Last modification timestamp
+
+FEATURES:
+- Two-column layout (form + list)
+- Character limits with live counters
+- Color-coded character warnings:
+  * 80%+ Orange warning
+  * 90%+ Red warning
+  * Over limit: Save disabled
+- Popup modal viewer for full content
+- Double-click content to edit
+- CRUD operations (Create, Read, Update, Delete)
+- Export formats: .txt (formatted) + .json (backup)
+- Import with data validation
+- Keyboard shortcuts:
+  * Ctrl+S: Save note
+  * Escape: Close modal
+- Search functionality (infrastructure ready)
+
+CHARACTER LIMITS:
+- Title: 100 characters maximum
+- Content: 1000 characters maximum
+- Preview: 150 characters in card view
+
+UI COMPONENTS:
+- Glass-morphism cards matching project theme
+- Live character counter with color coding
+- Toast notifications for all actions
+- Responsive design (single column on mobile)
+- Modal popup with metadata display
+
+DATA LOCATION: localStorage key 'notesManager'
+
+EXPORT FILES:
+- Formatted text: notes-export-{timestamp}.txt
+- JSON backup: notes-backup-{timestamp}.json
+
+==========================
+
+No notes have been created yet. 
+Add notes in the Notes Manager to see them here.
